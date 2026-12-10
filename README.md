@@ -1,24 +1,13 @@
 ## Hola Casablanca 👋
+
 - I'm Nam Chaser, you can call me Nam
--🔭 I’m a Backend Developer
-- ## GitHub Stats
- ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=hncs28&layout=compact&theme=radical)
+- 🔭 I’m a Backend Developer
 
-![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=hncs28&show_icons=true&theme=radical)
+## GitHub Stats
 
+<p>
+  <img src="./profile-summary-card-output/radical/3-stats.svg" alt="GitHub Stats" />
+  <img src="./profile-summary-card-output/radical/2-most-commit-language.svg" alt="Top Languages" />
+</p>
 
-![GitHub Streak](https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=radical)
-<!--
-**hncs28/hncs28** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working at Adamo Software
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![GitHub Streak](https://streak-stats.demolab.com?user=hncs28&theme=radical)](https://git.io/streak-stats)
